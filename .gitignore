@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Modelli trainati (troppo pesanti per GitHub)
+models/
+data/ratings.csv
+
+# Database utenti locale
+data/users.db
+
+# Virtual env
+venvsasi/
+.venv/
+venv/
